@@ -1,34 +1,25 @@
 # MyNotes – Personal Notes Application
 
-<p align="center">
-  <strong>A little space for every thought.</strong>
-  <br>
-  A minimalist, browser-based note-taking application designed to make writing, organizing, and managing personal notes simple and convenient.
-  <br><br>
-  <a href="https://prriyayadav.github.io/notes/">
-    <img src="https://img.shields.io/badge/EXPLORE%20LIVE%20DEMO-16A36A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo">
-  </a>
-</p>
+**A little space for every thought.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/IndexedDB-4479A1?style=flat-square" alt="IndexedDB">
-  <img src="https://img.shields.io/badge/License-MIT-16A36A?style=flat-square" alt="MIT License">
-</p>
+A minimalist, browser-based note-taking application designed to make writing, organizing, and managing personal notes simple and convenient.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Active%20Development-8B5CF6?style=flat-square" alt="Development Status">
-  <img src="https://img.shields.io/badge/Platform-Web-0EA5E9?style=flat-square" alt="Web Platform">
-  <img src="https://img.shields.io/badge/Storage-Local%20First-E09F3E?style=flat-square" alt="Local Storage">
-</p>
+[![Live Demo](https://img.shields.io/badge/EXPLORE_LIVE_DEMO-16A36A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prriyayadav.github.io/notes/)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![IndexedDB](https://img.shields.io/badge/IndexedDB-4479A1?style=flat-square)
+![MIT License](https://img.shields.io/badge/License-MIT-16A36A?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Web-0EA5E9?style=flat-square)
 
 ---
 
 ## Dashboard Preview
 
 ![MyNotes Dashboard](assests/screenshot/dashboard.png)
+
+*The MyNotes workspace featuring note organization, rich-text editing, customizable colors, and a minimalist dotted interface.*
 
 ---
 
@@ -90,15 +81,9 @@ Users can create, edit, organize, and customize their notes in one place. The ap
 | DOMPurify | HTML sanitization |
 | Google Fonts | Typography |
 
-### Technologies Used
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML CSS JavaScript" />
-</p>
-
 ---
 
-## Live Demo
+## Live Application
 
 Experience MyNotes directly in your browser.
 
@@ -151,7 +136,7 @@ MyNotes uses IndexedDB to store notes locally in the user's browser.
 - Regular backups are recommended.
 - JSON backup files can be used to restore previously exported notes.
 
-Your notes remain under your local browser storage rather than being uploaded to a centralized notes server.
+Your notes remain in local browser storage rather than being uploaded to a centralized notes server.
 
 ---
 
@@ -163,11 +148,20 @@ notes/
 ├── index.html
 ├── README.md
 ├── LICENSE
+├── CONTRIBUTING.md
+├── CHANGELOG.md
+├── SECURITY.md
+├── .gitignore
 ├── .nojekyll
 │
-└── assets/
-    └── screenshots/
-        └── dashboard.png
+├── assets/
+│   └── screenshot/
+│       └── dashboard.png
+│
+└── docs/
+    ├── USER_GUIDE.md
+    ├── DATA_STORAGE.md
+    └── FAQ.md
 ```
 
 ---
@@ -190,9 +184,44 @@ Ideas for future development:
 
 Contributions, suggestions, and bug reports are welcome!
 
-If you would like to contribute:
+If you would like to contribute to MyNotes:
 
-1. Fork this repository.
-2. Create a new branch.
-3. Make your changes.
-4. Test the application
+1. Fork the repository.
+2. Create a new branch for your changes.
+3. Make your modifications.
+4. Test the application.
+5. Submit a pull request describing your changes.
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a contribution.
+
+---
+
+## License
+
+This project is licensed under the **MIT License**.
+
+You are free to use, modify, and distribute this software according to the terms of the license.
+
+See the [LICENSE](LICENSE) file for details.
+
+---
+
+## Author
+
+**Priya Yadav**
+
+Computer Applications Student | Aspiring Software Developer
+
+- GitHub: [@prriyayadav](https://github.com/prriyayadav)
+- Project Repository: [MyNotes](https://github.com/prriyayadav/notes)
+- Live Application: [MyNotes – Live Demo](https://prriyayadav.github.io/notes/)
+
+---
+
+<p align="center">
+
+**Made with HTML, CSS and JavaScript.**
+
+*A little space for every thought.*
+
+</p>
