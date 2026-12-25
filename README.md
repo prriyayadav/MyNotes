@@ -1,82 +1,112 @@
- # MyNotes – Personal Notes Application
+# MyNotes – Personal Notes Application
 
-A minimalist, browser-based note-taking application designed to make writing, organizing, and managing personal notes simple and convenient.
+<p align="center">
+  <strong>A little space for every thought.</strong>
+  <br>
+  A minimalist, browser-based note-taking application designed to make writing, organizing, and managing personal notes simple and convenient.
+  <br><br>
+  <a href="https://prriyayadav.github.io/notes/">
+    <img src="https://img.shields.io/badge/EXPLORE%20LIVE%20DEMO-16A36A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo">
+  </a>
+</p>
 
-Built with **HTML, CSS, and Vanilla JavaScript**, MyNotes offers a distraction-free writing experience with a dotted monograph-inspired interface.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/IndexedDB-4479A1?style=flat-square" alt="IndexedDB">
+  <img src="https://img.shields.io/badge/License-MIT-16A36A?style=flat-square" alt="MIT License">
+</p>
 
-\<p align="center">   \<a href="[https://prriyayadav.github.io/notes/](https://prriyayadav.github.io/notes/)">     \<strong>Explore Live Demo →\</strong>   \</a> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Active%20Development-8B5CF6?style=flat-square" alt="Development Status">
+  <img src="https://img.shields.io/badge/Platform-Web-0EA5E9?style=flat-square" alt="Web Platform">
+  <img src="https://img.shields.io/badge/Storage-Local%20First-E09F3E?style=flat-square" alt="Local Storage">
+</p>
 
 ---
 
 ## Dashboard Preview
 
-\<p align="center">   \<img src="assets/screenshot/dashboard.png" alt="MyNotes application dashboard showing the note editor, folders, colors, and formatting tools" width="100%"> \</p>
+![MyNotes Dashboard](assets/screenshots/dashboard.png)
 
-## Overview
+---
 
-MyNotes is a client-side note-taking application that allows users to create, edit, organize, and customize their notes directly in their web browser.
+## About MyNotes
 
-It uses IndexedDB for local data storage, allowing users to manage their notes without creating an account or relying on a centralized online database.
+**MyNotes** is a lightweight, browser-based personal note-taking application built using HTML, CSS, and Vanilla JavaScript.
+
+Inspired by the simplicity of monograph notebooks, it combines a dotted-paper aesthetic with practical digital note-taking features.
+
+Users can create, edit, organize, and customize their notes in one place. The application uses IndexedDB to store notes locally in the browser, without requiring account registration or a centralized online database.
 
 ## Features
 
 ### Note Management
-
 - Create, edit, and delete notes.
 - Automatically save changes.
 - Pin important notes.
 - Mark notes as favorites.
-- Move deleted notes to trash and restore them.
+- Move notes to trash and restore them.
 
 ### Organization
+- Create and manage folders.
+- Add tags to notes.
+- Search and find notes.
+- Customize individual note colors.
 
-- Organize notes into folders.
-- Add and manage tags.
-- Search through notes.
-- Customize note colors.
-
-### Writing Experience
-
+### Writing and Editing
 - Rich-text formatting.
-- Checklist support.
-- Image attachments.
-- Adjustable text size.
-- Font customization.
-- Line-spacing settings.
+- Heading and normal text styles.
+- Bulleted lists and checklists.
+- Add pictures to notes.
+- Highlight important text.
+- Customize font size and typography.
+- Adjust line spacing.
 
 ### Appearance and Customization
-
 - Minimalist dotted monograph-inspired interface.
-- Light and dark mode.
+- Light mode and dark mode.
 - Multiple note color options.
-- Customizable typography and writing preferences.
+- Customizable writing preferences.
 
-### Data Management
-
-- Store notes locally using IndexedDB.
-- Download notes as a JSON backup.
-- Restore notes from an existing backup.
+### Backup and Data Management
+- Local data storage using IndexedDB.
+- Download notes as JSON backup files.
+- Restore notes from existing backups.
 - No account registration required.
 
-## Live Demo
-
-Try MyNotes directly in your browser:
-
-[**Open MyNotes – Live Application**](https://prriyayadav.github.io/notes/)
-
-No installation or account registration is required.
+---
 
 ## Technology Stack
 
-| Technology   | Purpose                                |
-| ------------ | -------------------------------------- |
-| HTML5        | Application structure                  |
-| CSS3         | Styling, layout, and responsive design |
-| JavaScript   | Application functionality              |
-| IndexedDB    | Local database and note storage        |
-| Canvas API   | Image resizing                         |
-| DOMPurify    | Sanitizing user-generated HTML         |
-| Google Fonts | Typography                             |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and interface design |
+| Vanilla JavaScript | Application functionality |
+| IndexedDB | Browser-based data storage |
+| Canvas API | Image resizing |
+| DOMPurify | HTML sanitization |
+| Google Fonts | Typography |
+
+### Technologies Used
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML CSS JavaScript" />
+</p>
+
+---
+
+## Live Demo
+
+Experience MyNotes directly in your browser.
+
+**[Open MyNotes – Live Application](https://prriyayadav.github.io/notes/)**
+
+No installation or account registration is required.
+
+---
 
 ## Getting Started
 
@@ -86,37 +116,44 @@ No installation or account registration is required.
 - Git (optional).
 - Internet connection for externally loaded fonts and DOMPurify.
 
-### Run Locally
+### Installation
 
-1. Clone the repository:
+**1. Clone the repository**
 
-   ```bash
-   git clone https://github.com/prriyayadav/notes.git
-   ```
+```bash
+git clone https://github.com/prriyayadav/notes.git
+```
 
-2. Navigate to the project directory:
+**2. Navigate to the project directory**
 
-   ```bash
-   cd notes
-   ```
+```bash
+cd notes
+```
 
-3. Open `index.html` in your browser.
+**3. Launch the application**
 
-Alternatively, use the Live Server extension in Visual Studio Code to run the application locally.
+Open `index.html` in your browser.
+
+Alternatively, use the Live Server extension in Visual Studio Code.
+
+---
 
 ## Data Storage and Privacy
 
-MyNotes is designed to store notes locally in the user's browser using IndexedDB.
+MyNotes uses IndexedDB to store notes locally in the user's browser.
 
-**Important considerations:**
+**Important information:**
 
-- Notes are not automatically synchronized between devices.
-- Notes are not stored in a centralized online database.
-- Clearing browser data may permanently remove locally stored notes.
-- Users should download backups regularly to protect their data.
-- Exported JSON backups can be used to restore previously saved notes.
+- Notes are stored in the browser where they were created.
+- Notes do not automatically synchronize across devices.
+- No centralized online database is used for note storage.
+- Clearing browser site data may result in permanent data loss.
+- Regular backups are recommended.
+- JSON backup files can be used to restore previously exported notes.
 
-The application does not require account registration.
+Your notes remain under your local browser storage rather than being uploaded to a centralized notes server.
+
+---
 
 ## Project Structure
 
@@ -125,6 +162,7 @@ notes/
 │
 ├── index.html
 ├── README.md
+├── LICENSE
 ├── .nojekyll
 │
 └── assets/
@@ -132,24 +170,21 @@ notes/
         └── dashboard.png
 ```
 
+---
+
 ## Future Improvements
 
-Potential enhancements for future versions:
+Ideas for future development:
 
 - [ ] Keyboard shortcuts.
-- [ ] Export notes to PDF.
-- [ ] Import and export individual notes.
-- [ ] Improved accessibility.
+- [ ] PDF export functionality.
+- [ ] Individual note import and export.
+- [ ] Enhanced accessibility.
 - [ ] Additional customization options.
-- [ ] Optional encrypted backup support.
+- [ ] Optional encrypted backups.
 - [ ] Optional cross-device synchronization.
 
-## Limitations
-
-- Notes are stored locally in the current browser.
-- Cross-device synchronization is not currently supported.
-- Browser storage can be lost if the user clears site data.
-- External resources such as fonts and DOMPurify require an internet connection.
+---
 
 ## Contributing
 
@@ -160,26 +195,4 @@ If you would like to contribute:
 1. Fork this repository.
 2. Create a new branch.
 3. Make your changes.
-4. Test the application.
-5. Submit a pull request describing your changes.
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting significant changes.
-
-## License
-
-This project is distributed under the MIT License. See [LICENSE](LICENSE) for details.
-
-## Author
-
-**Priya Yadav**
-
-Computer Applications Student | Aspiring Software Developer
-
-- GitHub: [@prriyayadav](https://github.com/prriyayadav)
-- Project: [MyNotes](https://prriyayadav.github.io/notes/)
-
----
-
-\<p align="center">
-&#x20; Built with HTML, CSS and JavaScript.
-\</p>
+4. Test the application
