@@ -28,7 +28,7 @@
 
 ## Dashboard Preview
 
-![MyNotes Dashboard](assets/screenshot/dashboard.png)
+![MyNotes Dashboard](assests/screenshot/dashboard.png)
 
 ---
 
