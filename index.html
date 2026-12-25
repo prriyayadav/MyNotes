@@ -59,6 +59,13 @@ h1{font:600 16px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.14em;b
 .card.sel{outline:0;box-shadow:4px 4px 0 #111}
 .sw{border-radius:50%}
 @media(max-width:760px){body{padding:8px;gap:8px}nav,#list{border:1px solid #111}}
+:root[data-theme=dark]{color-scheme:dark;--ink:#eceef2;--line:#8a8f9c;--accent:#eceef2;--mute:#a7adba}
+:root[data-theme=dark] body{background-color:#0f1013;background-image:radial-gradient(#777 .8px,transparent 1.1px)}
+:root[data-theme=dark] :is(nav,#list,#ed,dialog){background:#1b1d22;color:#eceef2;border-color:#8a8f9c}
+:root[data-theme=dark] :is(button,select,.meta,input[type=search],nav input){background:#1b1d22;color:#eceef2;border-color:#8a8f9c}
+:root[data-theme=dark] nav button:not(.on):not(.new){background:#262930;border-color:#8a8f9c}
+:root[data-theme=dark] :is(button.on,.new){background:#eceef2;color:#111}
+:root[data-theme=dark] .card.sel{box-shadow:4px 4px 0 #eceef2}
 </style>
 </head>
 <body>
@@ -69,6 +76,7 @@ h1{font:600 16px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.14em;b
 <label>Text size: <output id="fsv"></output><input type="range" id="fs" min="13" max="24"></label>
 <label>Font<select id="ff"><option value="'Plus Jakarta Sans',system-ui,sans-serif">Monograph</option><option value="Figtree,system-ui,sans-serif">Clean</option><option value="Lora,Georgia,serif">Book</option><option value="Caveat,cursive">Handwritten</option><option value="ui-monospace,monospace">Typewriter</option></select></label>
 <label>Line spacing<select id="lh"><option value="1.3">Compact</option><option value="1.5">Normal</option><option value="1.9">Relaxed</option></select></label>
+<label><input type="checkbox" id="dark"> Dark mode</label>
 <button id="reset">Reset to default</button> <button onclick="this.closest('dialog').close()">Done</button>
 </dialog>
 <script>
@@ -86,7 +94,7 @@ function save(n){if(n)n.at=Date.now();say(canSave?'Saving…':'Not saved');clear
 addEventListener('pagehide',write);document.addEventListener('visibilitychange',()=>document.hidden&&write());
 const note=()=>S.notes.find(n=>n.id===cur);
 function shown(){const q=$('#q').value.toLowerCase();return S.notes.filter(n=>view==='trash'?n.trash:!n.trash&&(view==='all'||view==='fav'&&n.fav||view==='f:'+n.folder||view==='t:'+n.tags.find(t=>'t:'+t===view))).filter(n=>[n.title,text(n.body),n.items.map(i=>i.t).join(' '),n.tags.join(' ')].join(' ').toLowerCase().includes(q)).sort((a,b)=>b.pin-a.pin||b.at-a.at)}
-function paint(e,c){const [r,g,b]=[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));e.style.background=c;e.style.color=r*.3+g*.59+b*.11<128?'#fff':'#1d2230'}
+function paint(e,c){if(c==='#ffffff'&&document.documentElement.dataset.theme==='dark')c='#1b1d22';const [r,g,b]=[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));e.style.background=c;e.style.color=r*.3+g*.59+b*.11<128?'#fff':'#1d2230'}
 function go(v){view=v;draw()}
 function drawNav(){const nav=$('nav'),b=(label,v)=>el('button',{textContent:label,className:view===v?'on':'',onclick:()=>go(v)});
 const add=el('input',{type:'text',placeholder:'New folder + Enter',ariaLabel:'New folder name',onkeydown:e=>{const v=add.value.trim();if(e.key==='Enter'&&v){if(!S.folders.includes(v))S.folders.push(v);save();go('f:'+v)}}});
@@ -125,9 +133,10 @@ title,body,items,pics,tags)}
 function draw(){drawNav();drawList();drawEd()}
 $('#q').oninput=drawList;
 const DEF={fs:'15',ff:"'Plus Jakarta Sans',system-ui,sans-serif",lh:'1.5'};
-function applySet(){const v={...DEF,...S.set},r=document.documentElement.style;r.setProperty('--fs',v.fs+'px');r.setProperty('--ff',v.ff);r.setProperty('--lh',v.lh);for(const k in DEF)$('#'+k).value=v[k];$('#fsv').textContent=v.fs+' px'}
+function applySet(){const v={...DEF,...S.set},r=document.documentElement.style;r.setProperty('--fs',v.fs+'px');r.setProperty('--ff',v.ff);r.setProperty('--lh',v.lh);for(const k in DEF)$('#'+k).value=v[k];$('#fsv').textContent=v.fs+' px';$('#dark').checked=!!v.dark;document.documentElement.dataset.theme=v.dark?'dark':'light'}
+$('#dark').onchange=e=>{S.set={...DEF,...S.set,dark:e.target.checked};applySet();save();draw()};
 for(const k in DEF)$('#'+k).oninput=e=>{S.set={...DEF,...S.set,[k]:e.target.value};applySet();save()};
-$('#reset').onclick=()=>{S.set={...DEF};applySet();save()};
+$('#reset').onclick=()=>{S.set={...DEF};applySet();save();draw()};
 load();
 downloads={save:async({filename,data})=>{const url=URL.createObjectURL(new Blob([data],{type:'application/json'})),a=el('a',{href:url,download:filename});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}};drawNav();
 </script>
