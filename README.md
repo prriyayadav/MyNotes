@@ -198,7 +198,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a contribution.
 
 ## License
 
-This project is licensed under the **Apache 2.0 **.
+This project is licensed under the **Apache 2.0**.
 
 See the [LICENSE](LICENSE) file for details.
 
